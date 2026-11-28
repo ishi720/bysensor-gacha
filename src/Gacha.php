@@ -1,6 +1,10 @@
 <?php
 declare(strict_types=1);
 
+namespace Ishi720\BysensorGacha;
+
+use InvalidArgumentException;
+
 /**
  * 物欲センサーガチャ
  *

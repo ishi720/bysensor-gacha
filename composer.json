@@ -1,0 +1,36 @@
+{
+    "name": "ishi720/bysensor-gacha",
+    "description": "集めるほど、まだ持っていない景品が出にくくなる「物欲センサー」ガチャ",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["gacha", "probability", "coupon-collector", "joke"],
+    "homepage": "https://github.com/ishi720/bysensor-gacha",
+    "authors": [
+        {
+            "name": "ishi720",
+            "homepage": "https://github.com/ishi720"
+        }
+    ],
+    "require": {
+        "php": ">=8.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.6 || ^10.5 || ^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ishi720\\BysensorGacha\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Ishi720\\BysensorGacha\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

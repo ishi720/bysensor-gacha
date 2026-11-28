@@ -12,10 +12,18 @@
 全部の景品の出やすさを足して、その中での割合が確率になります。
 減少率 0 のときは、普通のガチャ（全景品が同じ確率）と同じです。
 
+## インストール
+
+```bash
+composer require ishi720/bysensor-gacha
+```
+
 ## 使い方
 
 ```php
-require 'src/Gacha.php';
+require 'vendor/autoload.php';
+
+use Ishi720\BysensorGacha\Gacha;
 
 $prizes = [
     ['id' => 'cat',      'name' => 'ねこ'],
@@ -55,6 +63,13 @@ $gacha->isComplete($state); // 全種類そろったか
 | `Gacha::expectedPulls($n, $decay)` | 景品 `$n` 種類、減少率 `$decay` のときの、コンプまでの平均回数 |
 | `Gacha::decayForTarget($n, $target)` | コンプまでの平均回数が `$target` 回になる減少率 |
 
+## テスト
+
+```bash
+composer install
+composer test
+```
+
 ## 目安（景品10種類）
 
 | コンプまでの平均回数 | 減少率 | 最後の1個が出る確率 |
@@ -66,3 +81,11 @@ $gacha->isComplete($state); // 全種類そろったか
 | 500回 | 32.9% | 0.31% |
 | 1000回 | 38.2% | 0.15% |
 
+
+## 注意
+
+ネタ実装です。実際のサービスで、表示している確率と違う確率操作を行うと、景品表示法のガイドラインで問題になりますのでご注意ください。
+
+## ライセンス
+
+MIT
